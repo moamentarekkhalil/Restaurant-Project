@@ -1,5 +1,5 @@
 export const environment = {
-  production: false,
-  apiUrl: 'http://localhost:5000/api',
-  socketUrl: 'http://localhost:5000'
+  production: true,
+  apiUrl: 'https://restaurant-project-production-e8933381.up.railway.app/api',
+  socketUrl: 'https://restaurant-project-production-e8933381.up.railway.app'
 };
